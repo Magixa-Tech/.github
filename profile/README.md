@@ -1,12 +1,21 @@
-# ماجيكسا
+# ماجيكسا — Magixa Tech
 
-**فريق برمجي في الإسكندرية، بنبني أنظمة بتشتغل كل يوم في محلات وشركات ومدارس حقيقية.**
+**فريق برمجي في برج العرب الجديدة، الإسكندرية، بنبني أنظمة بتشتغل كل يوم في محلات وشركات ومدارس حقيقية.**
 
 ماجيكسا مش صفحة شخص. دي شغل أربعة شركاء مؤسسين بيشتغلوا مع بعض من أغسطس ٢٠٢٦: نظام كاشير ومخازن، متاجر إلكترونية، منصات تعليمية، وتطبيقات موبايل. والطريقة واحدة في كل مشروع: نقعد مع صاحب الشغل ونفهم المشكلة منه هو، وبعدين نبني أقل حاجة بتحلها وتفضل شغالة من غيرنا.
 
 وفي حاجة بنلتزم بيها في كل حاجة بنعملها: النظام اللي بيقف أول ما النت يقطع مش نظام. عشان كده أهم منتج عندنا بيبيع ويطبع الفاتورة ويخصم المخزون أوفلاين، ويزامن نفسه أول ما الشبكة ترجع.
 
 الصفحة دي فهرس شغلنا: اسم كل مشروع، ووصفه في سطرين، ولينك يفتحه. مفيش كود هنا، وده مقصود. الكود في المستودعات، والصفحة دي بتتكلم عن الشغل نفسه.
+
+## خدماتنا في إسكندرية
+
+- شركة برمجة في الإسكندرية وبرج العرب — [magixa.tech/software-company-alexandria](https://magixa.tech/software-company-alexandria)
+- تصميم مواقع ومتاجر إلكترونية في الإسكندرية — [magixa.tech/web-design-alexandria](https://magixa.tech/web-design-alexandria)
+- أنظمة ERP وكاشير أوفلاين في الإسكندرية — [magixa.tech/erp-pos-alexandria](https://magixa.tech/erp-pos-alexandria)
+- تصميم موقع عيادة في الإسكندرية — [magixa.tech/clinic-website-alexandria](https://magixa.tech/clinic-website-alexandria)
+- أنظمة ERP للمصانع في برج العرب — [magixa.tech/factory-erp-borg-el-arab](https://magixa.tech/factory-erp-borg-el-arab)
+- تطوير تطبيقات أندرويد في الإسكندرية — [magixa.tech/android-app-development-alexandria](https://magixa.tech/android-app-development-alexandria)
 
 ## الأنظمة والمنتجات
 
@@ -113,19 +122,31 @@
 
 ## تواصل
 
-[magixa.tech](https://magixa.tech) · contact@magixa.tech
+- الموقع: [magixa.tech](https://magixa.tech)
+- البريد: contact@magixa.tech
+- تليفون / واتساب: +20 155 865 2579
+- المكان: برج العرب الجديدة، الإسكندرية، مصر
 
 ---
 
-# Magixa
+# Magixa Tech
 
-**A software team in Alexandria, Egypt, building systems that run every day in real shops, companies and schools.**
+**A software studio in New Borg El Arab, Alexandria, Egypt, building systems that run every day in real shops, companies and schools.**
 
 Magixa is not one person's profile. It is four co-founders working together since August 2026: point of sale and stock control, online stores, learning platforms and mobile apps. The method is the same on every project. We sit with the owner, we get the problem from them and not from our own heads, then we build the smallest thing that solves it and keeps running without us.
 
 One rule holds across everything we build: a system that stops when the internet drops is not a system. That is why our main product sells, prints the receipt and deducts stock offline, and syncs the moment the connection returns.
 
 This page is an index of our work: the name of each project, two lines on what it does, and a link that opens it. There is no code here, on purpose. The code lives in the repositories; this page is about the work.
+
+## Services in Alexandria
+
+- Software company in Alexandria and New Borg El Arab — [magixa.tech/software-company-alexandria](https://magixa.tech/software-company-alexandria)
+- Web design and online stores in Alexandria — [magixa.tech/web-design-alexandria](https://magixa.tech/web-design-alexandria)
+- ERP and offline POS for shops in Alexandria — [magixa.tech/erp-pos-alexandria](https://magixa.tech/erp-pos-alexandria)
+- Clinic websites in Alexandria — [magixa.tech/clinic-website-alexandria](https://magixa.tech/clinic-website-alexandria)
+- Factory ERP in Borg El Arab — [magixa.tech/factory-erp-borg-el-arab](https://magixa.tech/factory-erp-borg-el-arab)
+- Android app development in Alexandria — [magixa.tech/android-app-development-alexandria](https://magixa.tech/android-app-development-alexandria)
 
 ## Systems and products
 
@@ -232,4 +253,7 @@ All four are co-founders. Work is split by project, not by titles. One partner's
 
 ## Contact
 
-[magixa.tech](https://magixa.tech) · contact@magixa.tech
+- Website: [magixa.tech](https://magixa.tech)
+- Email: contact@magixa.tech
+- Phone / WhatsApp: +20 155 865 2579
+- Location: New Borg El Arab, Alexandria, Egypt
