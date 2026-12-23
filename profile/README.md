@@ -45,7 +45,7 @@
 
 **DWD Edu**
 نظام إدارة تعليمية للجامعات: مساعد ذكي بيجاوب الطالب، وحضور بالـ GPS بدل الكشف الورقي.
-[dwd-edu.vercel.app](https://dwd-edu.vercel.app)
+[dwd.magixa.xyz](https://dwd.magixa.xyz)
 
 **تطبيق ختمة القرآن وحصن المسلم**
 تطبيق أندرويد شغال أوفلاين: المصحف كامل، حصن المسلم، ومواقيت صلاة بأذان.
@@ -55,15 +55,15 @@
 
 **CodeLevel**
 بيئة تدريب وتحديات في تطوير الواجهات الأمامية، بمحرر كود جوه المتصفح ومسار تعلّم منظم.
-[code-level-murex.vercel.app](https://code-level-murex.vercel.app/)
+[code-lvl.magixa.xyz](https://code-lvl.magixa.xyz/)
 
 **DS Master**
 منصة بصرية لشرح تراكيب البيانات والخوارزميات واختبارها، بفصول مرتبة وتخصيص كامل للشكل.
-[ds-master.vercel.app](https://ds-master.vercel.app/) · [الكود](https://github.com/abdullahprocom/ds-master)
+[ds.magixa.xyz](https://ds.magixa.xyz/) · [الكود](https://github.com/abdullahprocom/ds-master)
 
 **Java Study Hub**
 بوابة لمادة جافا على مدار ١٠ أسابيع، بأمثلة عملية وبنك أسئلة أكتر من ٢٥٠ سؤال.
-[java-study-hup.vercel.app](https://java-study-hup.vercel.app/)
+[java.magixa.xyz](https://java.magixa.xyz/)
 
 **Sonix Edu**
 منصة محتوى تعليمي لطلاب تكنولوجيا المعلومات: محاضرات وملفات ودروس مرتبة.
@@ -71,23 +71,23 @@
 
 **Circuit Shop**
 متجر مكونات إلكترونيات: بحث لحظي، سلة جانبية، وإتمام الطلب على واتساب.
-[circuit-shop.vercel.app](https://circuit-shop.vercel.app/) · [الكود](https://github.com/abdullahprocom/Sonix-Store)
+[circuit.magixa.xyz](https://circuit.magixa.xyz/) · [الكود](https://github.com/abdullahprocom/Sonix-Store)
 
 **Games Store Pro**
 متجر ألعاب رقمية بفلاتر سريعة وسلة وسيولة في العرض.
-[game-store-pro.vercel.app](https://game-store-pro.vercel.app/)
+[games.magixa.xyz](https://games.magixa.xyz/)
 
 **Go Lap**
 لوحة واحدة بتجمع أدوات جوجل وخدماتها كلها في واجهة واحدة.
-[go-lap.vercel.app](https://go-lap.vercel.app/) · [الكود](https://github.com/abdullahprocom/GO_LAP)
+[golap.magixa.xyz](https://golap.magixa.xyz/) · [الكود](https://github.com/abdullahprocom/GO_LAP)
 
 **Nova AI**
 صفحة هبوط لنظارة واقع معزز، بتصميم زجاجي وعرض تفاعلي للمواصفات.
-[nova-ai-inky.vercel.app](https://nova-ai-inky.vercel.app/) · [الكود](https://github.com/abdullahprocom/Nova-AI)
+[nova.magixa.xyz](https://nova.magixa.xyz/) · [الكود](https://github.com/abdullahprocom/Nova-AI)
 
 **Sonix DevHub**
 بوابة كورسات: أكتر من ١٦ فيديو عربي مجاني، ومجسم 3D بالـ WebGL.
-[sonix-dev-hub.vercel.app](https://sonix-dev-hub.vercel.app/) · [الكود](https://github.com/abdullahprocom/Sonix-DevHub)
+[devhub.magixa.xyz](https://devhub.magixa.xyz/) · [الكود](https://github.com/abdullahprocom/Sonix-DevHub)
 
 ## مستودعات على حساب عبدالله
 
@@ -95,7 +95,7 @@
 
 **0EGP**
 دليل عربي لأكتر من ٥٠ مصدر دخل من غير رأس مال، بخطوات عملية لكل مسار.
-[0egp.vercel.app](https://0egp.vercel.app) · [الكود](https://github.com/abdullahprocom/0egp)
+[0egp.magixa.xyz](https://0egp.magixa.xyz) · [الكود](https://github.com/abdullahprocom/0egp)
 
 **Games Store**
 مكتبة ألعاب بلينكات تنزيل رسمية من المتاجر.
@@ -176,7 +176,7 @@ A study platform for IT students at Borg El Arab Technological University: 7 cou
 
 **DWD Edu**
 A university management platform: an assistant that answers students, and GPS attendance instead of a paper sheet.
-[dwd-edu.vercel.app](https://dwd-edu.vercel.app)
+[dwd.magixa.xyz](https://dwd.magixa.xyz)
 
 **Quran and Hisn al-Muslim app**
 An offline Android app: the full Quran, Hisn al-Muslim, and prayer times with the call to prayer.
@@ -186,15 +186,15 @@ An offline Android app: the full Quran, Hisn al-Muslim, and prayer times with th
 
 **CodeLevel**
 A training and challenge environment for front-end development, with an in-browser code editor and a structured learning path.
-[code-level-murex.vercel.app](https://code-level-murex.vercel.app/)
+[code-lvl.magixa.xyz](https://code-lvl.magixa.xyz/)
 
 **DS Master**
 A visual platform for learning and testing data structures and algorithms, with ordered chapters and full theme control.
-[ds-master.vercel.app](https://ds-master.vercel.app/) · [code](https://github.com/abdullahprocom/ds-master)
+[ds.magixa.xyz](https://ds.magixa.xyz/) · [code](https://github.com/abdullahprocom/ds-master)
 
 **Java Study Hub**
 A ten-week Java course portal with practical examples and a question bank of more than 250 questions.
-[java-study-hup.vercel.app](https://java-study-hup.vercel.app/)
+[java.magixa.xyz](https://java.magixa.xyz/)
 
 **Sonix Edu**
 A learning content platform for IT students: lectures, files and lessons in order.
@@ -202,23 +202,23 @@ A learning content platform for IT students: lectures, files and lessons in orde
 
 **Circuit Shop**
 An electronics components store: live search, a side cart, and checkout over WhatsApp.
-[circuit-shop.vercel.app](https://circuit-shop.vercel.app/) · [code](https://github.com/abdullahprocom/Sonix-Store)
+[circuit.magixa.xyz](https://circuit.magixa.xyz/) · [code](https://github.com/abdullahprocom/Sonix-Store)
 
 **Games Store Pro**
 A digital games store with fast filters and a smooth cart.
-[game-store-pro.vercel.app](https://game-store-pro.vercel.app/)
+[games.magixa.xyz](https://games.magixa.xyz/)
 
 **Go Lap**
 One dashboard that gathers Google's tools and services into a single interface.
-[go-lap.vercel.app](https://go-lap.vercel.app/) · [code](https://github.com/abdullahprocom/GO_LAP)
+[golap.magixa.xyz](https://golap.magixa.xyz/) · [code](https://github.com/abdullahprocom/GO_LAP)
 
 **Nova AI**
 A landing page for AR glasses, with a glass design and an interactive spec showcase.
-[nova-ai-inky.vercel.app](https://nova-ai-inky.vercel.app/) · [code](https://github.com/abdullahprocom/Nova-AI)
+[nova.magixa.xyz](https://nova.magixa.xyz/) · [code](https://github.com/abdullahprocom/Nova-AI)
 
 **Sonix DevHub**
 A course hub: more than 16 free Arabic videos and a 3D WebGL scene.
-[sonix-dev-hub.vercel.app](https://sonix-dev-hub.vercel.app/) · [code](https://github.com/abdullahprocom/Sonix-DevHub)
+[devhub.magixa.xyz](https://devhub.magixa.xyz/) · [code](https://github.com/abdullahprocom/Sonix-DevHub)
 
 ## Repositories on Abdallah's account
 
@@ -226,7 +226,7 @@ Open source work on one co-founder's account. Anything with closed code is not l
 
 **0EGP**
 An Arabic guide to more than 50 ways to earn online with no capital, with practical steps for each path.
-[0egp.vercel.app](https://0egp.vercel.app) · [code](https://github.com/abdullahprocom/0egp)
+[0egp.magixa.xyz](https://0egp.magixa.xyz) · [code](https://github.com/abdullahprocom/0egp)
 
 **Games Store**
 A games library with official store download links.
